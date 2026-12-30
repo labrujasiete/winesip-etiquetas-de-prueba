@@ -1,53 +1,54 @@
 # Conjunto de prueba de etiquetas de WineSip
 
-72 fotos reales de etiquetas, 41 vinos distintos, con la lectura correcta de cada una (confirmada el 29 de diciembre de 2026). Sirve para medir el escáner de la App antes y después de cada cambio.
+72 fotos reales de etiquetas, con 41 vinos que se pueden identificar por su etiqueta, con la lectura correcta de cada una (confirmada el 29 de diciembre de 2026). Sirve para medir el escáner de la App antes y después de cada cambio.
 
 - Las fotos de una misma sección son del **mismo vino**; la añada puede cambiar.
+- El nombre de un vino nunca es solo su uva, "Edición Especial" o "Vineyards". Si la etiqueta no trae un nombre propio, se arma con los demás datos: "Corona del Valle - Tempranillo".
 - **—** quiere decir que ese dato no se ve en la foto, y lo correcto es dejarlo vacío.
-- Las fotos no llevan metadatos (ubicación, fecha ni teléfono) ni el nombre de quien las tomó. Son de usuarios: este repositorio debe seguir siendo privado.
+- Las fotos no llevan metadatos (ubicación, fecha ni teléfono) ni el nombre de quien las tomó.
 
 ## Índice
 
 | Vino | Productor | Designación | Uvas | Fotos |
 |---|---|---|---|---|
 | [Aulla en Valle](#aulla-en-valle) | Aulla | — | — | #1 #2 |
-| [Bajalupano](#bajalupano-malbec) | Bajalupano | Reserva | Malbec | #3 |
-| [Bajalupano](#bajalupano-merlot) | Bajalupano | Reserva | Merlot | #4 |
-| [Malbec](#frubio-malbec) | Bodegas F. Rubio | — | Malbec | #5 #29 |
+| [Bajalupano - Reserva Malbec](#bajalupano-malbec) | Bajalupano | Reserva | Malbec | #3 |
+| [Bajalupano - Reserva Merlot](#bajalupano-merlot) | Bajalupano | Reserva | Merlot | #4 |
+| [Bodegas F. Rubio - Malbec](#frubio-malbec) | Bodegas F. Rubio | — | Malbec | #5 #29 |
 | [Cardinale](#sanantonio-cardinale) | San Antonio Winery | — | — | #6 #7 |
 | [Casta Tinta](#castatinta-petitverdot) | Casta | — | Petit Verdot | #8 #9 |
-| [Tempranillo](#corona-tempranillo) | Corona del Valle | — | Tempranillo | #10 |
-| [Chardonnay](#corona-chardonnay) | Corona del Valle | — | Chardonnay | #11 |
+| [Corona del Valle - Tempranillo](#corona-tempranillo) | Corona del Valle | — | Tempranillo | #10 |
+| [Corona del Valle - Chardonnay](#corona-chardonnay) | Corona del Valle | — | Chardonnay | #11 |
 | [Deseo de Cortés](#deseo-cortes) | — | — | Syrah | #12 #13 |
-| [Don Valentín Lacrado](#don-valentin) | Valentín Bianchi | Lacrado | — | #14 #15 |
-| [Edición Especial](#rotary-2019) | Rotary | Edición Especial | — | #16 #17 |
-| [F. Chauvenet](#chauvenet) | F. Chauvenet | — | Malbec, Ruby Cabernet | #18 #19 |
+| [Don Valentín](#don-valentin) | Valentín Bianchi | Lacrado | — | #14 #15 |
+| [Rotary - Edición Especial](#rotary-2019) | Rotary | Edición Especial | — | #16 #17 |
+| [F. Chauvenet - Malbec, Ruby Cabernet](#chauvenet) | F. Chauvenet | — | Malbec, Ruby Cabernet | #18 #19 |
 | [Herencia](#frubio-herencia) | Bodegas F. Rubio | — | — | #20 #21 |
 | [Isosceles](#justin-isosceles) | Justin | Reserve | — | #22 #23 |
-| [Cabernet Sauvignon](#lupe-cabernet) | La Casa de Doña Lupe | — | Cabernet Sauvignon | #24 #25 |
-| [Boutique](#cetto-boutique-syrah) | L.A. Cetto | — | Syrah | #26 |
+| [La Casa de Doña Lupe - Cabernet Sauvignon](#lupe-cabernet) | La Casa de Doña Lupe | — | Cabernet Sauvignon | #24 #25 |
+| [L.A. Cetto - Boutique Syrah](#cetto-boutique-syrah) | L.A. Cetto | — | Syrah | #26 |
 | [Los Pasos](#lospasos-cabernet) | Séptima | — | Cabernet Sauvignon | #27 #28 |
 | [Silk](#menage-silk) | Ménage à Trois | — | — | #30 #31 #32 |
-| [Ensamble de Tintos](#misiones-ensamble) | Misiones de California | — | — | #33 |
-| [Nebbiolo](#misiones-nebbiolo) | Misiones de California | — | Nebbiolo | #34 |
+| [Misiones de California - Ensamble de Tintos](#misiones-ensamble) | Misiones de California | — | — | #33 |
+| [Misiones de California - Nebbiolo](#misiones-nebbiolo) | Misiones de California | — | Nebbiolo | #34 |
 | [Navigator](#navigator) | Precision Wine Co. | — | Zinfandel | #35 |
 | [Panul](#panul-merlot) | Viña Marchigue | — | Merlot | #36 #37 |
 | [Panul](#panul-cabernet) | Viña Marchigue | — | Cabernet Sauvignon | #38 #39 |
 | [Pascual I](#pascual-1) | Pascual | — | Barbera, Sangiovese | #40 #41 #43 |
-| [Penumbra](#penumbra-cabernet) | Penumbra | — | Cabernet Sauvignon | #44 |
-| [Penumbra](#penumbra-syrahmalbec) | Penumbra | — | Syrah, Malbec | #45 |
-| [Penumbra](#penumbra-malbec) | Penumbra | — | Malbec | #46 |
-| [Picabuey](#picabuey-malbec) | Picabuey | — | Malbec | #47 #48 |
+| [Penumbra - Cabernet Sauvignon](#penumbra-cabernet) | Penumbra | — | Cabernet Sauvignon | #44 |
+| [Penumbra - Syrah, Malbec](#penumbra-syrahmalbec) | Penumbra | — | Syrah, Malbec | #45 |
+| [Penumbra - Malbec](#penumbra-malbec) | Penumbra | — | Malbec | #46 |
+| [Picabuey - Malbec](#picabuey-malbec) | Picabuey | — | Malbec | #47 #48 |
 | [Puente de Piedra](#puentepiedra) | Puente de Piedra | — | — | #52 #53 |
-| [Sangiovese](#frubio-sangiovese) | Bodegas F. Rubio | — | Sangiovese | #54 |
-| [Santa Julia](#santajulia-brutrose) | Santa Julia | Brut | — | #55 |
-| [Santa Julia](#santajulia-cuvee) | Santa Julia | — | — | #56 |
+| [Bodegas F. Rubio - Sangiovese](#frubio-sangiovese) | Bodegas F. Rubio | — | Sangiovese | #54 |
+| [Santa Julia - Brut Rosé](#santajulia-brutrose) | Santa Julia | Brut | — | #55 |
+| [Santa Julia - Classic Cuvée](#santajulia-cuvee) | Santa Julia | — | — | #56 |
 | [Solybarro](#solybarro-garnacha) | Cavas Sol y Barro | — | Garnacha | #57 #58 |
 | [Stella Rosso](#stellarosa-rosso) | Stella Rosa | — | — | #59 #60 #61 |
-| [Vineyards](#trapiche-vineyards-cabernet) | Trapiche | — | Cabernet Sauvignon | #62 #63 |
+| [Trapiche Vineyards - Cabernet Sauvignon](#trapiche-vineyards-cabernet) | Trapiche | — | Cabernet Sauvignon | #62 #63 |
 | [Turriga](#argiolas-turriga) | Argiolas | — | — | #64 #65 |
-| [Valle Seco](#valleseco-blanco) | Valle Seco | — | Sauvignon Blanc, Moscatel de Alexandria | #66 |
-| [Valle Seco](#valleseco-rosado) | Valle Seco | — | Mourvèdre | #67 |
+| [Valle Seco - Sauvignon Blanc, Moscatel de Alexandria](#valleseco-blanco) | Valle Seco | — | Sauvignon Blanc, Moscatel de Alexandria | #66 |
+| [Valle Seco - Mourvèdre](#valleseco-rosado) | Valle Seco | — | Mourvèdre | #67 |
 | [Valtorto](#valtorto) | Quinta and Vineyard Bottlers | — | — | #68 #69 |
 | [Luces](#vinasdelvero-luces) | Viñas del Vero | — | — | #70 #71 |
 | [Tomo Uno](#tomo-uno) | Vinícola Total | Clarete | — | #72 |
@@ -64,7 +65,7 @@
 
 <a id="bajalupano-malbec"></a>
 
-## Bajalupano
+## Bajalupano - Reserva Malbec
 
 **Productor:** Bajalupano · **Designación:** Reserva · **Uvas:** Malbec
 
@@ -74,7 +75,7 @@
 
 <a id="bajalupano-merlot"></a>
 
-## Bajalupano
+## Bajalupano - Reserva Merlot
 
 **Productor:** Bajalupano · **Designación:** Reserva · **Uvas:** Merlot
 
@@ -84,7 +85,7 @@
 
 <a id="frubio-malbec"></a>
 
-## Malbec
+## Bodegas F. Rubio - Malbec
 
 **Productor:** Bodegas F. Rubio · **Designación:** — · **Uvas:** Malbec
 
@@ -114,7 +115,7 @@
 
 <a id="corona-tempranillo"></a>
 
-## Tempranillo
+## Corona del Valle - Tempranillo
 
 **Productor:** Corona del Valle · **Designación:** — · **Uvas:** Tempranillo
 
@@ -124,7 +125,7 @@
 
 <a id="corona-chardonnay"></a>
 
-## Chardonnay
+## Corona del Valle - Chardonnay
 
 **Productor:** Corona del Valle · **Designación:** — · **Uvas:** Chardonnay
 
@@ -144,7 +145,7 @@
 
 <a id="don-valentin"></a>
 
-## Don Valentín Lacrado
+## Don Valentín
 
 **Productor:** Valentín Bianchi · **Designación:** Lacrado · **Uvas:** —
 
@@ -154,7 +155,7 @@
 
 <a id="rotary-2019"></a>
 
-## Edición Especial
+## Rotary - Edición Especial
 
 **Productor:** Rotary · **Designación:** Edición Especial · **Uvas:** —
 
@@ -164,7 +165,7 @@
 
 <a id="chauvenet"></a>
 
-## F. Chauvenet
+## F. Chauvenet - Malbec, Ruby Cabernet
 
 **Productor:** F. Chauvenet · **Designación:** — · **Uvas:** Malbec, Ruby Cabernet
 
@@ -194,7 +195,7 @@
 
 <a id="lupe-cabernet"></a>
 
-## Cabernet Sauvignon
+## La Casa de Doña Lupe - Cabernet Sauvignon
 
 **Productor:** La Casa de Doña Lupe · **Designación:** — · **Uvas:** Cabernet Sauvignon
 
@@ -204,7 +205,7 @@
 
 <a id="cetto-boutique-syrah"></a>
 
-## Boutique
+## L.A. Cetto - Boutique Syrah
 
 **Productor:** L.A. Cetto · **Designación:** — · **Uvas:** Syrah
 
@@ -234,7 +235,7 @@
 
 <a id="misiones-ensamble"></a>
 
-## Ensamble de Tintos
+## Misiones de California - Ensamble de Tintos
 
 **Productor:** Misiones de California · **Designación:** — · **Uvas:** —
 
@@ -244,7 +245,7 @@
 
 <a id="misiones-nebbiolo"></a>
 
-## Nebbiolo
+## Misiones de California - Nebbiolo
 
 **Productor:** Misiones de California · **Designación:** — · **Uvas:** Nebbiolo
 
@@ -294,7 +295,7 @@
 
 <a id="penumbra-cabernet"></a>
 
-## Penumbra
+## Penumbra - Cabernet Sauvignon
 
 **Productor:** Penumbra · **Designación:** — · **Uvas:** Cabernet Sauvignon
 
@@ -304,7 +305,7 @@
 
 <a id="penumbra-syrahmalbec"></a>
 
-## Penumbra
+## Penumbra - Syrah, Malbec
 
 **Productor:** Penumbra · **Designación:** — · **Uvas:** Syrah, Malbec
 
@@ -314,7 +315,7 @@
 
 <a id="penumbra-malbec"></a>
 
-## Penumbra
+## Penumbra - Malbec
 
 **Productor:** Penumbra · **Designación:** — · **Uvas:** Malbec
 
@@ -324,7 +325,7 @@
 
 <a id="picabuey-malbec"></a>
 
-## Picabuey
+## Picabuey - Malbec
 
 **Productor:** Picabuey · **Designación:** — · **Uvas:** Malbec
 
@@ -344,7 +345,7 @@
 
 <a id="frubio-sangiovese"></a>
 
-## Sangiovese
+## Bodegas F. Rubio - Sangiovese
 
 **Productor:** Bodegas F. Rubio · **Designación:** — · **Uvas:** Sangiovese
 
@@ -354,7 +355,7 @@
 
 <a id="santajulia-brutrose"></a>
 
-## Santa Julia
+## Santa Julia - Brut Rosé
 
 **Productor:** Santa Julia · **Designación:** Brut · **Uvas:** —
 
@@ -364,7 +365,7 @@
 
 <a id="santajulia-cuvee"></a>
 
-## Santa Julia
+## Santa Julia - Classic Cuvée
 
 **Productor:** Santa Julia · **Designación:** — · **Uvas:** —
 
@@ -394,7 +395,7 @@
 
 <a id="trapiche-vineyards-cabernet"></a>
 
-## Vineyards
+## Trapiche Vineyards - Cabernet Sauvignon
 
 **Productor:** Trapiche · **Designación:** — · **Uvas:** Cabernet Sauvignon
 
@@ -414,7 +415,7 @@
 
 <a id="valleseco-blanco"></a>
 
-## Valle Seco
+## Valle Seco - Sauvignon Blanc, Moscatel de Alexandria
 
 **Productor:** Valle Seco · **Designación:** — · **Uvas:** Sauvignon Blanc, Moscatel de Alexandria
 
@@ -424,7 +425,7 @@
 
 <a id="valleseco-rosado"></a>
 
-## Valle Seco
+## Valle Seco - Mourvèdre
 
 **Productor:** Valle Seco · **Designación:** — · **Uvas:** Mourvèdre
 
@@ -466,7 +467,9 @@
 
 ## Fotos donde no se ve el nombre
 
-| #42 · añada — | #49 · añada — | #50 · añada — | #51 · añada — |
+Lo correcto es que el escáner deje el nombre vacío. El vino se sabe por quien lo cató, no por la foto.
+
+| #42 · Pascual 2 | #49 · Plata Pura | #50 · Plata Pura | #51 · Navigator (reverso) |
 |:---:|:---:|:---:|:---:|
 | <img src="fotos/42.jpg" width="200" alt="Etiqueta 42"> | <img src="fotos/49.jpg" width="200" alt="Etiqueta 49"> | <img src="fotos/50.jpg" width="200" alt="Etiqueta 50"> | <img src="fotos/51.jpg" width="200" alt="Etiqueta 51"> |
 
